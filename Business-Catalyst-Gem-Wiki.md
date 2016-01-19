@@ -1,6 +1,4 @@
-# Business Catalyst Gem Wiki Home
-
-CSV class references:
+# CSV class references:
 
 * ProductRow
 * CatalogRow
