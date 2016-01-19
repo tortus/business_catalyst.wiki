@@ -1,1 +1,4 @@
-Welcome to the business_catalyst wiki!
+# CSV class references:
+
+* ProductRow
+* CatalogRow
