@@ -1,4 +1,4 @@
 # CSV class references:
 
-* ProductRow
-* CatalogRow
+* [BusinessCatalyst::CSV::ProductRow](./ProductRow-Reference-Guide)
+* [BusinessCatalyst::CSV:CatalogRow](./CatalogRow-Reference-Guide)
