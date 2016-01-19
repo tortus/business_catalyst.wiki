@@ -1,4 +1,4 @@
-# All columns:
+# All columns available in subclasses of BusinessCatalyst::CSV::ProductRow
 
 ```ruby
 # [Header, method, default, transformer]
